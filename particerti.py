@@ -89,5 +89,5 @@ def process_registrations(csv_file):
 # Main Execution
 if __name__ == "__main__":
     CSV_FILE = r"C:\Users\HP\OneDrive\Desktop\tech_fusion_registeration.csv"  # Replace with your actual CSV file path
-    process_registrations(CSV_FILE)
+    process_registrations(CSV_FILE
 
