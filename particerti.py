@@ -9,7 +9,7 @@ import sys
 sys.stdout.reconfigure(encoding='utf-8')
 
 # Email Configuration
-SMTP_SERVER = "smtp.gmail.com"  # Change if using a different email provider
+SMTP_SERVER = "smtp.gmail.com"  
 SMTP_PORT = 587
 SENDER_EMAIL = "tic.techassist@gmail.com"  # Replace with your email
 SENDER_PASSWORD = "**** **** **** ****"   # Replace with your app password
@@ -17,7 +17,7 @@ SENDER_PASSWORD = "**** **** **** ****"   # Replace with your app password
 CERT_TEMPLATE = r"C:\Users\HP\OneDrive\Desktop\participation.png"  # Path to your certificate image
 FONT_PATH = "arial.ttf"  # Adjust based on your system
 NAME_FONT_SIZE = 60
-EVENT_FONT_SIZE = 22  # Smaller font size for event name
+EVENT_FONT_SIZE = 22  
 
 # Text positions
 NAME_POSITION = (650, 430)  
@@ -68,7 +68,6 @@ def send_email(recipient_email, cert_buffer, participant_name, event_name):
     except Exception as e:
         print(f"❌ Failed to send certificate to {participant_name} ({recipient_email}): {e}")
 
-# Process registrations
 def process_registrations(csv_file):
     try:
         df = pd.read_csv(csv_file)
@@ -91,3 +90,4 @@ def process_registrations(csv_file):
 if __name__ == "__main__":
     CSV_FILE = r"C:\Users\HP\OneDrive\Desktop\tech_fusion_registeration.csv"  # Replace with your actual CSV file path
     process_registrations(CSV_FILE)
+
